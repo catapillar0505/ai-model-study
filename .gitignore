@@ -1,0 +1,10 @@
+# 학습 가중치 — 용량 문제로 제외 (파일당 50~100MB)
+*.pt
+*.onnx
+*.tflite
+weights/
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
+desktop.ini
